@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Hushan-08/leetcode-Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Hushan-08/leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Hushan-08/leetcode-Problems/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/Hushan-08/leetcode-Problems/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/Hushan-08/leetcode-Problems/tree/master/0704-binary-search) |
 | [1672-richest-customer-wealth](https://github.com/Hushan-08/leetcode-Problems/tree/master/1672-richest-customer-wealth) |
 ## Math
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Hushan-08/leetcode-Problems/tree/master/0147-insertion-sort-list) |
 | [0268-missing-number](https://github.com/Hushan-08/leetcode-Problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hushan-08/leetcode-Problems/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/Hushan-08/leetcode-Problems/tree/master/0414-third-maximum-number) |
 ## Interactive
 |  |
 | ------- |
